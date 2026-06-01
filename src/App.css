@@ -1,0 +1,38 @@
+.container{
+
+  background-color: rgb(153, 0, 255);
+  margin-left:  400px;
+  padding: 20px;
+
+  width: 500px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+
+.inp {
+  background-color: brown;
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  margin: 10px;
+  
+  
+  padding: 10px;
+  text-align: center;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: large;
+}
+
+.btn {
+
+  margin: 10px;
+  padding: 10px;
+  text-align: center;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: large;
+  align-items: end;
+  background-color: burlywood;
+}
